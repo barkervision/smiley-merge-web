@@ -1,0 +1,9 @@
+{
+  "name": "Smiley Merge (Web)",
+  "short_name": "SmileyMerge",
+  "display": "standalone",
+  "start_url": "./index.html",
+  "background_color": "#f9fbff",
+  "theme_color": "#f9fbff",
+  "icons": []
+}
